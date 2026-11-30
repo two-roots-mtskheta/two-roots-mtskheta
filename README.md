@@ -1,30 +1,32 @@
 # ორი ფესვი | TWO ROOTS · MTSKHETA
 
-**ორი ხე. ორი კულტურა. ერთი სტუმარმასპინძლობა.**  
-*Two trees. Two cultures. One warm welcome.*
+ქართული საოჯახო კაფის, საცხობის, კენიური ყავისა და ფერმერული კუთხის ოფიციალური ვებგვერდი მცხეთაში (GitHub Pages).
 
-ქართული საოჯახო კაფე, საცხობი, კენიური ყავა და ფერმერული გემოები მცხეთაში.  
-*A small family-run place in Mtskheta, where Georgian baking traditions meet Kenyan coffee and local farm produce.*
+## 📍 ლოკაციები და მიმდინარე სტატუსი
+- **მცხეთა (მთავარი გვერდი):** ქართული საცხობი, კენიური ყავა, ტკბილეული და ფერმერული პროდუქტები
+- **ნატახტარი (განახლების პროცესში):** [two-roots-mtskheta.github.io/two-roots-natakhtari](https://two-roots-mtskheta.github.io/two-roots-natakhtari/) — ლუკოილის ბენზინგასამართი სადგურის მოპირდაპირედ (კაფე Two Roots, 6-ნომრიანი სასტუმრო, ცხოველების მაღაზია და გასაქირავებელი კომერციული ფართი)
 
----
+## ✨ ძირითადი ფუნქციონალი
+- **ორენოვანი ინტერფეისი:** სრული გადართვა ქართულ (`ქარ`) და ინგლისურ (`EN`) ენებს შორის
+- **მენიუ და კომბინაციები:** ქართული საცხობი, ყავა, ტკბილეული, ფერმერული კუთხე და სპეციალური შეთავაზებები
+- **სწრაფი კონტაქტი:** WhatsApp ღილაკი (`+995 599 426 782`), ელ-ფოსტა და პირდაპირი გადასვლა ნატახტარის გვერდზე
 
-### 🌐 ვებგვერდი / Website
-👉 [https://two-roots-mtskheta.github.io/](https://two-roots-mtskheta.github.io/)
-
----
-
-### 📋 რას ნახავთ გვერდზე / What's Inside
-* **ჩვენი ისტორია (Our Story):** მუხისა და ბაობაბის იდეით გაერთიანებული ქართული და აფრიკული ფესვები.
-* **მენიუ (Menu):** ახლად გამომცხვარი იმერული და მეგრული ხაჭაპური, ლობიანი, კენიური ყავა და შინაური დესერტები.
-* **ფერმერული კუთხე (Farm Corner):** ადგილობრივი ქართული ყველი, სეზონური ხილი და მწვანილი.
-* **ორენოვანი მხარდაჭერა (Bilingual):** ქართული (`GE`) და ინგლისური (`EN`) ინტერფეისი.
+## 📞 კონტაქტი
+- **WhatsApp:** [+995 599 426 782](https://wa.me/995599426782)
+- **ელ-ფოსტა:** tworoots.mtskheta@gmail.com
+- **ნატახტარის გვერდი:** [two-roots-mtskheta.github.io/two-roots-natakhtari](https://two-roots-mtskheta.github.io/two-roots-natakhtari/)
 
 ---
 
-### ✉️ კონტაქტი / Contact
-* **ელფოსტა / Email:** [tworoots.mtskheta@gmail.com](mailto:tworoots.mtskheta@gmail.com)
-* **მდებარეობა / Location:** მცხეთა, საქართველო / Mtskheta, Georgia
+# Two Roots · Mtskheta
 
----
+Official website for **Two Roots (ორი ფესვი)** in Mtskheta, Georgia — Georgian bakery, Kenyan coffee, homemade treats, and local farm produce.
 
-© TWO ROOTS · MTSKHETA
+## 📍 Locations & Status
+- **Mtskheta:** Georgian bakery, Kenyan coffee, sweets & drinks, and farm corner
+- **Natakhtari (Under Renovation):** [two-roots-mtskheta.github.io/two-roots-natakhtari](https://two-roots-mtskheta.github.io/two-roots-natakhtari/) — opposite the Lukoil gas station
+
+## 📞 Contact & Links
+- **WhatsApp:** [+995 599 426 782](https://wa.me/995599426782)
+- **Email:** tworoots.mtskheta@gmail.com
+- **Natakhtari Page:** [two-roots-mtskheta.github.io/two-roots-natakhtari](https://two-roots-mtskheta.github.io/two-roots-natakhtari/)

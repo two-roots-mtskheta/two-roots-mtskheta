@@ -3,7 +3,7 @@
 **Two Trees. Two Cultures. One Warm Welcome.**  
 A family-run café, bakery and farm corner in Mtskheta, Georgia, inspired by Georgian traditions and African spirit.
 
-🌐 **Live Website:** [two-roots-mtskheta.github.io/two-roots-mtskheta](https://two-roots-mtskheta.github.io/two-roots-mtskheta/)
+🌐 **Live Website:** [two-roots-mtskheta.github.io](https://two-roots-mtskheta.github.io/)
 
 ---
 
@@ -93,7 +93,7 @@ Two cultures come together through Georgian hospitality, traditional baking and 
 ## 📁 Project Structure
 
 ```text
-two-roots-mtskheta/
+two-roots-mtskheta.github.io/
 │
 ├── index.html
 ├── README.md
